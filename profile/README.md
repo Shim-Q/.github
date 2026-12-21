@@ -3,8 +3,6 @@
   <img alt="Shim-Q" src="https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo-light.svg" width="200">
 </picture>
 
-# Shim-Q
-
 A ready-made workspace for teams that build Azure infrastructure with PowerShell, Bicep and Azure Pipelines. Every developer gets the same folder layout, the same editor settings and the same code validation, set up with one command.
 
 ## The workspace stack
