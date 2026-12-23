@@ -19,4 +19,4 @@ A ready-made workspace for teams that build Azure infrastructure with PowerShell
 2. Clone it and follow its README to run the first setup.
 3. List your own repositories in `.vscode/repositories.json` and they are cloned next to the others.
 
-All repositories are licensed under the MIT License.
+All repositories are licensed under the Apache License 2.0. You may use, change and sell the code, as long as you include the license and the credit to Edwin Goedhart (Shim-Q) when you pass it on.
