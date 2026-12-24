@@ -32,4 +32,5 @@ repositories, builds the shared modules and gives you the same editor settings a
 
 ## License
 
-By contributing, you agree that your contribution is licensed under the MIT License of the repository.
+By contributing, you agree that your contribution is licensed under the Apache License 2.0 of the repository.
+Start a new script with the same copyright lines as the existing scripts.
